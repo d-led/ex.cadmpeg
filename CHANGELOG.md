@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+Dependencies brought up to date: `ex_doc` 0.40.5, the `cadmpeg_nif` crate's
+lockfile, and the CI actions at their current majors. No API change.
+
 ## 0.1.1
 
 The front page says what this build does, and the how-to said whom it is for.
